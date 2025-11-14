@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Калькулятор</title>
+    <style>
+        body { font-family: "Times New Roman"; text-align: center; margin-top: 50px; }
+        input, button { font-size: 18px; padding: 10px; margin: 5px; }
+        .res { margin-top: 20px; font-size: 20px; }
+    </style>
+</head>
+<body>
+<h1>КальКулятор</h1>
+<form method="post">
+    <input type="text" name="expression" placeholder="enter text" required />
+    <button type="submit">Обчислити</button>
+</form>
+<div class="res" th:if="${expression}">
+    <p><b>Вираз:</b> <span th:text="${expression}"></span></p>
+    <p><b>Результат:</b> <span th:text="${result}"></span></p>
+</div>
+</body>
+</html>
